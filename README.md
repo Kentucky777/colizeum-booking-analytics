@@ -112,6 +112,8 @@ $$\text{Общий фонд} = (\text{Количество ПК} \times 168\text
 ## 5. Процесс бронирования (BPMN 2.0)
 
 Файл схемы в стандартном XML формате: [`booking_process.bpmn`](./booking_process.bpmn).
+<img width="1838" height="528" alt="image" src="https://github.com/user-attachments/assets/fcd25107-0540-4628-9e70-17033c0913a1" />
+
 
 
 ### Разбор шлюзов:
